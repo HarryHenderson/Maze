@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Maze Escape</title>
+
+  <link rel="icon" type="image/png" href="LogoMakr-11kwr4.png">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="eyebrow">Blue × Pink Techno Maze</p>
+      <h1>Neon Maze Escape</h1>
+      <p class="subtitle">Collect neon chips, reach the portal, and beat all 3 stages.</p>
+    </section>
+
+    <section class="top-actions" aria-label="Game options">
+      <button id="start-game" class="primary-btn">Start Game</button>
+      <button id="pause-game" class="secondary-btn">Pause</button>
+      <button id="music-toggle" class="secondary-btn">Music: On</button>
+    </section>
+
+    <section class="stage-panel" aria-label="Stage selector">
+      <button class="stage-btn active" data-level="easy">Easy</button>
+      <button class="stage-btn" data-level="medium">Medium</button>
+      <button class="stage-btn" data-level="hard">Hard</button>
+    </section>
+
+    <section class="hud" aria-label="Game status">
+      <div class="hud-card"><span>Stage</span><strong id="stage-name">Easy</strong></div>
+      <div class="hud-card"><span>Time</span><strong id="timer">45</strong></div>
+      <div class="hud-card"><span>Moves</span><strong id="moves">0</strong></div>
+      <div class="hud-card"><span>Chips</span><strong id="chips">0/0</strong></div>
+      <div class="hud-card"><span>Score</span><strong id="score">0</strong></div>
+    </section>
+
+    <section id="maze-container" aria-label="Maze game board">
+      <div id="maze"></div>
+      <div id="player" aria-label="Player"></div>
+    </section>
+
+    <p class="hint">Use arrow keys, WASD, or the buttons. Collect every chip before entering the portal.</p>
+
+    <section id="controls" aria-label="Movement controls">
+      <button class="control-btn" id="up" aria-label="Move up">↑</button>
+      <button class="control-btn" id="left" aria-label="Move left">←</button>
+      <button class="control-btn" id="right" aria-label="Move right">→</button>
+      <button class="control-btn" id="down" aria-label="Move down">↓</button>
+    </section>
+
+    <button id="new-game" class="primary-btn">Restart Stage</button>
+  </main>
+
+  <div id="toast" aria-live="polite"></div>
+
+  <div id="message" role="dialog" aria-modal="true" aria-live="polite">
+    <div class="message-card">
+      <h2 id="message-text">Ready?</h2>
+      <p id="message-subtext">Press Start Game to begin the neon escape.</p>
+      <div class="message-actions">
+        <button id="resume-game" class="primary-btn">Resume</button>
+        <button id="next-stage" class="primary-btn">Next Stage</button>
+        <button id="try-again" class="secondary-btn">Try Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
